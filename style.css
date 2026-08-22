@@ -15,7 +15,7 @@
 
   --serif: "Times New Roman", Times, serif;
   --display: "Bodoni Moda", "Times New Roman", serif;
-  --script: "Beau Rivage", "Pinyon Script", "Brush Script MT", cursive;
+  --script: "Ballet", "Brush Script MT", cursive;
 
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --measure: 34rem;
@@ -190,7 +190,6 @@ button:focus-visible {
   bottom: 0;
   width: min(58%, 44rem);
   margin: 0;
-  border-left: 1.5px solid var(--ink);
   background: var(--rule);
 }
 
@@ -246,12 +245,10 @@ button:focus-visible {
 .media-box {
   position: relative;
   margin: 0;
-  border: 1px solid var(--rule);
   display: grid;
   place-items: center;
   color: var(--muted);
   text-align: center;
-  padding: 1rem;
   font-family: var(--serif);
   font-size: 0.8rem;
 }
@@ -280,8 +277,6 @@ button:focus-visible {
   flex: 0 0 22%;
   min-width: 0;
   aspect-ratio: 1 / 4;
-  border: none;
-  padding: 0;
 }
 
 @media (min-width: 55rem) {
@@ -292,16 +287,12 @@ button:focus-visible {
 
 .portrait {
   position: relative;
-  border: 1px solid var(--ink);
-  outline: 1px solid var(--rule);
-  outline-offset: 6px;
   aspect-ratio: 3 / 4;
   display: grid;
   place-items: center;
   color: var(--muted);
   text-align: center;
-  padding: 1rem;
-  margin: 6px;
+  margin: 0;
 }
 
 .portrait img {
