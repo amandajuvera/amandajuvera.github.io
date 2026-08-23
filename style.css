@@ -81,6 +81,8 @@ button:focus-visible {
 .masthead__nameplate {
   display: block;
   font-family: var(--script);
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 16;
   font-size: clamp(2rem, 5vw, 3.25rem);
   line-height: 1;
   padding: 0.5rem 0 0.75rem;
@@ -195,7 +197,7 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 70% 45%;
+  object-position: 25% 50%;
   filter: brightness(1.35) contrast(0.75) saturate(0.7);
 }
 
@@ -222,6 +224,8 @@ button:focus-visible {
   padding: 0 var(--gutter);
   text-align: center;
   font-family: var(--script);
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 16;
   font-size: clamp(2.5rem, 10vw, 9.25rem);
   line-height: 1;
   color: var(--oxblood);
@@ -567,8 +571,8 @@ button:focus-visible {
   justify-content: space-between;
 }
 
-.foot--overlap {
-  margin-top: -6.8rem;
+.foot--flush {
+  margin-top: 0;
 }
 
 .foot__left {
