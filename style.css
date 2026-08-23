@@ -194,6 +194,8 @@ button:focus-visible {
 }
 
 .cover-split__image img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -233,22 +235,19 @@ button:focus-visible {
 
 /* ---------- ABOUT ---------- */
 
-.about {
-  display: grid;
-  gap: clamp(2rem, 5vw, 4rem);
-  grid-template-columns: 1fr;
+.about-hero {
+  position: relative;
 }
 
-.about-grid {
-  display: grid;
-  align-items: stretch;
-  gap: clamp(2rem, 5vw, 4rem);
-  grid-template-columns: 1fr;
+.about-hero__text {
+  padding: clamp(2.5rem, 7vw, 5.5rem) var(--gutter) 0 var(--gutter);
+  box-sizing: border-box;
 }
 
 .about-media {
   position: relative;
   min-height: 24rem;
+  margin: 0 var(--gutter) 2.5rem;
 }
 
 .about-media > figure {
@@ -266,6 +265,23 @@ button:focus-visible {
   bottom: 0;
 }
 
+@media (min-width: 55rem) {
+  .about-hero__text {
+    max-width: 56%;
+    padding-bottom: 0;
+  }
+
+  .about-media {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 42%;
+    min-height: 0;
+    margin: 0;
+  }
+}
+
 .media-box {
   position: relative;
   margin: 0;
@@ -278,6 +294,8 @@ button:focus-visible {
 }
 
 .media-box img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -291,12 +309,6 @@ button:focus-visible {
   object-position: center top;
 }
 
-@media (min-width: 55rem) {
-  .about-grid {
-    grid-template-columns: 1.3fr 1fr;
-  }
-}
-
 .portrait {
   position: relative;
   display: grid;
@@ -307,6 +319,8 @@ button:focus-visible {
 }
 
 .portrait img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -315,12 +329,6 @@ button:focus-visible {
 
 .portrait figcaption {
   margin-top: 0.6rem;
-}
-
-@media (min-width: 55rem) {
-  .about {
-    grid-template-columns: 20rem 1fr;
-  }
 }
 
 /* interests — hairline index */
@@ -533,6 +541,7 @@ button:focus-visible {
 }
 
 .work__shot {
+  position: relative;
   aspect-ratio: 16 / 9;
   border: 1px solid var(--rule);
   display: grid;
@@ -546,6 +555,8 @@ button:focus-visible {
 }
 
 .work__shot img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -581,10 +592,6 @@ button:focus-visible {
 
 .foot--flush {
   margin-top: 0;
-}
-
-.foot--overlap {
-  margin-top: -1rem;
 }
 
 .foot__left {
