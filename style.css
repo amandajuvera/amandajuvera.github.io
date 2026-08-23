@@ -33,8 +33,6 @@ html {
 
 body {
   margin: 0;
-  min-height: 100vh;
-  border: clamp(8px, 1.6vw, 16px) solid var(--ink);
   background: var(--paper);
   color: var(--ink);
   font-family: var(--serif);
@@ -188,7 +186,7 @@ button:focus-visible {
   top: 0;
   right: 0;
   bottom: 0;
-  width: min(58%, 44rem);
+  width: 50%;
   margin: 0;
   background: var(--rule);
 }
@@ -212,14 +210,12 @@ button:focus-visible {
 }
 
 .cover-name-script {
-  position: relative;
-  z-index: 1;
   margin: clamp(2.5rem, 13vh, 6rem) 0 0 var(--gutter);
   font-family: var(--script);
-  font-size: clamp(3.5rem, 12vw, 9.5rem);
-  line-height: 0.85;
+  font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+  line-height: 1.1;
   color: var(--oxblood);
-  max-width: 92%;
+  max-width: calc(50% - var(--gutter));
 }
 
 /* ---------- ABOUT ---------- */
@@ -237,6 +233,13 @@ button:focus-visible {
 }
 
 .about-media {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.about-media__stack {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
@@ -268,15 +271,9 @@ button:focus-visible {
   aspect-ratio: 2 / 1;
 }
 
-.media-cluster {
-  display: flex;
-  gap: 0.75rem;
-}
-
 .media-box--lace {
   flex: 0 0 22%;
   min-width: 0;
-  aspect-ratio: 1 / 4;
 }
 
 @media (min-width: 55rem) {
@@ -340,21 +337,6 @@ button:focus-visible {
 }
 
 /* ---------- RESUME ---------- */
-
-.resume-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 2rem;
-  flex-wrap: wrap-reverse;
-}
-
-.portrait--small {
-  width: 150px;
-  aspect-ratio: 3 / 4;
-  margin: 0;
-  flex-shrink: 0;
-}
 
 .resume-actions {
   display: flex;
@@ -552,6 +534,10 @@ button:focus-visible {
   align-items: flex-end;
   gap: 0.75rem 2rem;
   justify-content: space-between;
+}
+
+.foot--overlap {
+  margin-top: -2.75rem;
 }
 
 .foot__left {
