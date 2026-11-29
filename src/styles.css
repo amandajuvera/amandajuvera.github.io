@@ -25,7 +25,7 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   position: absolute;
   left: -20%;
   right: -20%;
-  top: 10%;
+  top: 13.5%;
   margin: 0;
   text-align: center;
   font-family: Ballet, cursive;
@@ -81,7 +81,7 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
 
 #t-about { left: 14.2%; top: 47.2%; }
 #t-work { left: 33.6%; top: 79.8%; }
-#t-skills { left: 58.5%; top: 53.5%; }
+#t-skills { left: 77%; top: 50%; }
 #t-projects { left: 72.6%; top: 76.6%; }
 #t-ask { left: 4.5%; top: 63.5%; }
 
