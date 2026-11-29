@@ -70,6 +70,7 @@ export default function App() {
     <>
       <main className={['stage', askOpen && 'has-ask', (openWindow || askOpen) && 'has-window'].filter(Boolean).join(' ')} ref={stageRef}>
         <Name />
+        <p className="tagline">{t.tagline}</p>
         <BinaryArt id="bow" art={BOW} fitToWidth animated />
         <BinaryArt id="flower" art={FLOWER} fitToWidth animated />
         <TurnAround alt={t.backAlt} />

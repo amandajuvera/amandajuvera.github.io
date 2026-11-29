@@ -10,6 +10,10 @@ export const LINKS = {
 export const TEXT = {
   en: {
     lang: 'español',
+    tagline: 'software engineer\ncomputer science @ umich',
+    status: 'graduating dec 2026 · ann arbor, mi',
+    resume: 'resume',
+    resumeLabel: 'Resume (PDF)',
     langLabel: 'Ver el sitio en español',
     close: 'Close window',
     nav: 'Main',
@@ -71,6 +75,10 @@ export const TEXT = {
 
   es: {
     lang: 'english',
+    tagline: 'ingeniera de software\nciencias de la computación @ umich',
+    status: 'me gradúo en dic. 2026 · ann arbor, mi',
+    resume: 'currículum',
+    resumeLabel: 'Currículum (PDF)',
     langLabel: 'View the site in English',
     close: 'Cerrar ventana',
     nav: 'Principal',
