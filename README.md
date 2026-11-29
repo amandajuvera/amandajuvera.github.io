@@ -20,6 +20,8 @@ src/
   icons.js                  LinkedIn and GitHub icon shapes
   styles.css                every style: colors, positions, phone layout
   App.jsx                   puts the page together; remembers language; opens/closes windows
+  agent.js                  talks to the Ask me agent and runs the tool loop
+  useAgent.js               keeps the chat; runs the agent's tool calls on the page
   assets/                   your photos (me.webp, back.webp)
   components/
     Name.jsx                "Amanda Juvera" sized to fill the width
@@ -27,6 +29,7 @@ src/
     NavTabs.jsx             the four black bracket buttons
     Window.jsx              pop-up window: centered, draggable, X / Esc to close
     WindowContent.jsx       what's inside About, Work, Skills and Projects
+    AskWindow.jsx           the [Ask me] chat window
     Footer.jsx              Español/English switch + social icons
     WingsCursor.jsx         the binary angel-wing cursor
 ```
@@ -35,6 +38,11 @@ Common edits:
 - Change a sentence, job, project or skill: `src/content.js` (remember the Spanish version too).
 - Move a button: the `#t-about`, `#t-work`, … rules in `src/styles.css` (percent of the page).
 - Swap a photo: replace the file in `src/assets/` with one of the same name.
+
+## The [Ask me] AI agent
+
+The server part lives in `agent/` — see **agent/README.md** for how it works and how to set it up.
+Until it's connected, the [Ask me] window says the assistant isn't connected yet.
 
 ## Put it online (GitHub Pages, free)
 
