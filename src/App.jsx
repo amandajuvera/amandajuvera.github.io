@@ -68,7 +68,7 @@ export default function App() {
 
   return (
     <>
-      <main className={askOpen ? 'stage has-ask' : 'stage'} ref={stageRef}>
+      <main className={['stage', askOpen && 'has-ask', (openWindow || askOpen) && 'has-window'].filter(Boolean).join(' ')} ref={stageRef}>
         <Name />
         <BinaryArt id="bow" art={BOW} fitToWidth animated />
         <BinaryArt id="flower" art={FLOWER} fitToWidth animated />
