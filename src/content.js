@@ -9,14 +9,14 @@ export const LINKS = {
 
 export const TEXT = {
   en: {
-    lang: 'Español',
+    lang: 'español',
     langLabel: 'Ver el sitio en español',
     close: 'Close window',
     nav: 'Main',
     tabs: { about: 'About me', work: 'Work', skills: 'Skills', projects: 'Projects', ask: 'Ask me' },
     smilingAlt: 'Amanda Juvera smiling, sitting in a black off-the-shoulder top',
 
-    aboutTitle: '[about me]',
+    aboutTitle: 'about me',
     about: [
       'Hi, I’m Amanda, a senior at the University of Michigan studying Computer Science (BS) interested in software engineering.',
       'Outside of technology, I love fashion, painting, dystopian storytelling, weightlifting and traveling.',
@@ -24,7 +24,7 @@ export const TEXT = {
     ],
     backAlt: 'Amanda from behind, hands on hips, in a black top and dark jeans',
 
-    workTitle: '[work experience]',
+    workTitle: 'work experience',
     moreHint: 'click a row to read more',
     jobs: [
       ['oracle cloud infrastructure', 'software engineer intern', 'Redesigned how OCI’s vulnerability scanner handles SmartNIC artifacts that bundle several filesystems, building the per-filesystem scanning pipeline in Java. It eliminated 700+ false-positive alerts and surfaced 1,000+ real vulnerabilities that had been missed.'],
@@ -34,7 +34,7 @@ export const TEXT = {
       ['university of michigan, computer science department', 'computer science mentor', 'Mentored 20+ computer science students, finding each one’s learning gaps and adapting explanations and debugging strategies so they could solve problems on their own.'],
     ],
 
-    projectsTitle: '[projects]',
+    projectsTitle: 'projects',
     projects: [
       ['multi-threaded network file server', 'C++, TCP', 'A concurrent, crash-consistent file server for many simultaneous users and nested directories, using fine-grained reader-writer locks with hand-over-hand traversal and ordered disk writes that keep metadata consistent.'],
       ['virtual memory manager', 'C++', 'A demand-paged virtual memory system with swap- and file-backed pages, copy-on-write fork() and clock page replacement, designed to minimize disk I/O and page copies.'],
@@ -43,7 +43,7 @@ export const TEXT = {
       ['personal website', 'React, JavaScript, CSS', 'This site: React and Vite, binary art converted from my own drawings, draggable accessible windows, English/Spanish, and automatic deployment with GitHub Actions.'],
     ],
 
-    skillsTitle: '[skills]',
+    skillsTitle: 'skills',
     skills: [
       ['languages', ['c++', 'java', 'python', 'javascript', 'swiftui', 'html', 'tailwind css', 'css', 'julia', 'r']],
       ['technologies / frameworks', ['react', 'next.js', 'node.js', 'pandas', 'scikit-learn', 'flask', 'docker', 'kubernetes', 'supabase', 'postgresql']],
@@ -51,7 +51,7 @@ export const TEXT = {
     ],
     soon: 'This window is still being designed.',
 
-    askTitle: '[ask me anything]',
+    askTitle: 'ask me anything',
     askIntro: 'Hi! I’m an AI assistant that knows about Amanda’s work. Try: “What did she build at Oracle?”',
     askLabel: 'Your question',
     askEmpty: 'Type a question first.',
@@ -70,14 +70,14 @@ export const TEXT = {
   },
 
   es: {
-    lang: 'English',
+    lang: 'english',
     langLabel: 'View the site in English',
     close: 'Cerrar ventana',
     nav: 'Principal',
     tabs: { about: 'Sobre mí', work: 'Experiencia', skills: 'Habilidades', projects: 'Proyectos', ask: 'Pregúntame' },
     smilingAlt: 'Amanda Juvera sonriendo, sentada, con una blusa negra de hombros descubiertos',
 
-    aboutTitle: '[sobre mí]',
+    aboutTitle: 'sobre mí',
     about: [
       'Hola, soy Amanda, estudiante de último año en la Universidad de Michigan. Estudio Ciencias de la Computación (BS) y me interesa la ingeniería de software.',
       'Fuera de la tecnología, me encantan la moda, la pintura, las historias distópicas, el levantamiento de pesas y viajar.',
@@ -85,7 +85,7 @@ export const TEXT = {
     ],
     backAlt: 'Amanda de espaldas, con las manos en la cintura, con blusa negra y jeans oscuros',
 
-    workTitle: '[experiencia laboral]',
+    workTitle: 'experiencia laboral',
     moreHint: 'haz clic en una fila para leer más',
     jobs: [
       ['oracle cloud infrastructure', 'pasante de ingeniería de software', 'Rediseñé cómo el escáner de vulnerabilidades de OCI analiza los artefactos SmartNIC que incluyen varios sistemas de archivos, construyendo en Java el proceso de escaneo por sistema de archivos. Eliminó más de 700 falsas alertas y detectó más de 1.000 vulnerabilidades reales que antes pasaban desapercibidas.'],
@@ -95,7 +95,7 @@ export const TEXT = {
       ['universidad de michigan, departamento de ciencias de la computación', 'mentora de ciencias de la computación', 'Fui mentora de más de 20 estudiantes de ciencias de la computación, identificando lo que le faltaba a cada uno y adaptando explicaciones y estrategias de depuración para que resolvieran problemas por su cuenta.'],
     ],
 
-    projectsTitle: '[proyectos]',
+    projectsTitle: 'proyectos',
     projects: [
       ['servidor de archivos en red multihilo', 'C++, TCP', 'Un servidor de archivos concurrente y resistente a fallos para muchos usuarios a la vez y directorios anidados, con bloqueos de lectura-escritura de grano fino, recorrido mano sobre mano y escrituras ordenadas en disco que mantienen los metadatos consistentes.'],
       ['gestor de memoria virtual', 'C++', 'Un sistema de memoria virtual con paginación bajo demanda, páginas respaldadas en swap y en archivos, fork() con copia en escritura y reemplazo de páginas por reloj, diseñado para minimizar la E/S de disco y las copias de páginas.'],
@@ -104,7 +104,7 @@ export const TEXT = {
       ['sitio web personal', 'React, JavaScript, CSS', 'Este sitio: React y Vite, arte binario hecho a partir de mis propios dibujos, ventanas arrastrables y accesibles, inglés/español y publicación automática con GitHub Actions.'],
     ],
 
-    skillsTitle: '[habilidades]',
+    skillsTitle: 'habilidades',
     skills: [
       ['lenguajes', ['c++', 'java', 'python', 'javascript', 'swiftui', 'html', 'tailwind css', 'css', 'julia', 'r']],
       ['tecnologías / frameworks', ['react', 'next.js', 'node.js', 'pandas', 'scikit-learn', 'flask', 'docker', 'kubernetes', 'supabase', 'postgresql']],
@@ -112,7 +112,7 @@ export const TEXT = {
     ],
     soon: 'Esta ventana todavía está en diseño.',
 
-    askTitle: '[pregúntame lo que quieras]',
+    askTitle: 'pregúntame lo que quieras',
     askIntro: '¡Hola! Soy un asistente de IA que conoce el trabajo de Amanda. Prueba: “¿Qué hizo en Oracle?”',
     askLabel: 'Tu pregunta',
     askEmpty: 'Escribe una pregunta primero.',

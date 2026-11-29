@@ -60,7 +60,7 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   bottom: 0;
   height: 55%;
   width: auto;
-  transform: translateX(-50%);
+  transform: translateX(-45.4%); /* the figure sits left of the image's middle, so this centers her */
   z-index: 1;
   user-select: none;
   -webkit-user-drag: none;
@@ -70,19 +70,16 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
 .tab {
   position: absolute;
   z-index: 3;
-  background: rgba(255, 255, 255, .18);
+  background: none;
   color: var(--ink);
   border: 0;
-  font: 600 clamp(15px, 1.55vw, 23px)/1 "Bodoni Moda", Georgia, serif;
+  font: 400 clamp(16px, 1.7vw, 25px)/1 "Bodoni Moda", Georgia, serif;
   text-transform: uppercase;
   letter-spacing: -.01em;
   padding: .3em .45em .25em;
   min-height: 44px;
-  /* the soft look: a thin stroke on the letters, a dark blurred halo, and a blur of the art behind */
-  -webkit-text-stroke: .5px var(--ink);
-  text-shadow: 0 0 3px rgba(0, 0, 0, .55), 0 0 7px rgba(0, 0, 0, .3);
-  -webkit-backdrop-filter: blur(3px);
-  backdrop-filter: blur(3px);
+  /* soft look: a dark blurred halo around thin letters */
+  text-shadow: 0 0 3px rgba(0, 0, 0, .5), 0 0 8px rgba(0, 0, 0, .25);
   transition: text-shadow .2s, transform .2s;
 }
 .tab:hover { transform: translateY(-1px); text-shadow: 0 0 2px rgba(0, 0, 0, .6), 0 0 12px rgba(0, 0, 0, .45); }
@@ -109,15 +106,12 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
 .foot .tab { position: static; }
 .tab.lang {
   background: none;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-  font-weight: 400;
-  text-shadow: 0 0 3px rgba(0, 0, 0, .35);
-  color: var(--ink);
+  font: 400 clamp(15px, 1.3vw, 18px)/1 Inter, system-ui, sans-serif;
+  text-transform: none;
+  text-shadow: none;
+  letter-spacing: 0;
   padding: 4px 0;
   min-height: 44px;
-  font-size: clamp(16px, 1.6vw, 23px);
-  letter-spacing: .01em;
 }
 .tab.lang:hover {
   transform: none;
