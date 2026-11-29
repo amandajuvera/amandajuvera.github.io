@@ -57,17 +57,15 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   left: 56.5%;
   bottom: 0;
   height: 62%;
-  aspect-ratio: 395 / 760; /* the back photo's shape */
-  transform: translateX(-45.4%); /* centers the figure, which sits left of the photo's middle */
+  aspect-ratio: 521 / 900; /* the photos' shape */
+  transform: translateX(-44.5%); /* centers the figure, which sits left of the photo's middle */
   z-index: 1;
   user-select: none;
 }
 /* the three stop-motion frames, stacked; each lined up on her center */
 .me img { position: absolute; bottom: 0; height: 100%; visibility: hidden; -webkit-user-drag: none; pointer-events: none; }
 .me img.on { visibility: visible; }
-.me .frame-back { left: 0; width: 100%; }
-.me .frame-side { left: -3.19%; width: 91.39%; }
-.me .frame-front { left: -7.19%; width: 94.68%; }
+.me img { left: 0; width: 100%; }
 
 /* ---------- Black bracket buttons ---------- */
 .tab {
