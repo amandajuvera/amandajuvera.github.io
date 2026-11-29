@@ -76,7 +76,7 @@ export default function WindowContent({ kind, t }) {
         <div className="skills">
           {t.skills.map(([group, items]) => (
             <section key={group}>
-              <h3>[{group}]</h3>
+              <h3>{group}</h3>
               <ul>
                 {items.map((item) => (
                   <li key={item}>{item}</li>
