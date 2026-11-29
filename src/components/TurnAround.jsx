@@ -31,6 +31,19 @@ export default function TurnAround({ alt }) {
     return () => clearTimeout(t)
   }, [frame, target])
 
+  // Turn around once on its own after the binary art has decoded in,
+  // so visitors discover the effect. Skipped if they're already hovering.
+  const hoveredRef = useRef(false)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const show = setTimeout(() => !hoveredRef.current && setTarget(FRAMES.length - 1), 2400)
+    const hide = setTimeout(() => !hoveredRef.current && setTarget(0), 3900)
+    return () => {
+      clearTimeout(show)
+      clearTimeout(hide)
+    }
+  }, [])
+
   // Read each frame's transparency once, for accurate hover detection.
   useEffect(() => {
     FRAMES.forEach(({ src }, i) => {
@@ -65,7 +78,11 @@ export default function TurnAround({ alt }) {
     <div
       ref={wrapRef}
       className="me"
-      onPointerMove={(e) => e.pointerType === 'mouse' && setTarget(overFigure(e) ? last : 0)}
+      onPointerMove={(e) => {
+        if (e.pointerType !== 'mouse') return
+        hoveredRef.current = true
+        setTarget(overFigure(e) ? last : 0)
+      }}
       onPointerLeave={(e) => e.pointerType === 'mouse' && setTarget(0)}
       onClick={(e) => e.nativeEvent.pointerType !== 'mouse' && setTarget((t) => (t ? 0 : last))} // tap on phones
     >
