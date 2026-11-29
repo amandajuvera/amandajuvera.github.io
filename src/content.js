@@ -23,7 +23,7 @@ export const TEXT = {
     aboutTitle: 'about me',
     about: [
       'Hi, I’m Amanda, a senior at the University of Michigan studying Computer Science (BS) interested in software engineering.',
-      'Outside of technology, I love fashion, painting, dystopian storytelling, weightlifting and traveling.',
+      'Outside of technology, I love fashion, painting, dystopian stories, weightlifting and traveling.',
       'Feel free to reach out!',
     ],
     backAlt: 'Amanda from behind, hands on hips, in a black top and dark jeans',
