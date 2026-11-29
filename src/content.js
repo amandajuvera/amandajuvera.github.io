@@ -14,7 +14,7 @@ export const TEXT = {
     close: 'Close window',
     nav: 'Main',
     tabs: { about: '[About]', work: '[Work]', skills: '[Skills]', projects: '[Projects]', ask: '[Ask me]' },
-    meAlt: 'Amanda Juvera smiling, sitting in a black off-the-shoulder top',
+    smilingAlt: 'Amanda Juvera smiling, sitting in a black off-the-shoulder top',
 
     aboutTitle: '[about me]',
     about: [
@@ -22,7 +22,7 @@ export const TEXT = {
       'Outside of technology, I love fashion, painting, dystopian storytelling, weightlifting and traveling.',
       'Feel free to reach out!',
     ],
-    aboutAlt: 'Amanda from behind, hands on hips, in a black top and dark jeans',
+    backAlt: 'Amanda from behind, hands on hips, in a black top and dark jeans',
 
     workTitle: '[work experience]',
     moreHint: 'click a row to read more',
@@ -75,7 +75,7 @@ export const TEXT = {
     close: 'Cerrar ventana',
     nav: 'Principal',
     tabs: { about: '[Sobre mí]', work: '[Experiencia]', skills: '[Habilidades]', projects: '[Proyectos]', ask: '[Pregúntame]' },
-    meAlt: 'Amanda Juvera sonriendo, sentada, con una blusa negra de hombros descubiertos',
+    smilingAlt: 'Amanda Juvera sonriendo, sentada, con una blusa negra de hombros descubiertos',
 
     aboutTitle: '[sobre mí]',
     about: [
@@ -83,7 +83,7 @@ export const TEXT = {
       'Fuera de la tecnología, me encantan la moda, la pintura, las historias distópicas, el levantamiento de pesas y viajar.',
       '¡No dudes en escribirme!',
     ],
-    aboutAlt: 'Amanda de espaldas, con las manos en la cintura, con blusa negra y jeans oscuros',
+    backAlt: 'Amanda de espaldas, con las manos en la cintura, con blusa negra y jeans oscuros',
 
     workTitle: '[experiencia laboral]',
     moreHint: 'haz clic en una fila para leer más',

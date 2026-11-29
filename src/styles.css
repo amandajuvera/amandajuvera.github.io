@@ -141,7 +141,7 @@ html[lang=es] .win.big { width: min(1240px, 94%); }
 
 /* About */
 .body.about { padding: 8px 5% 56px 47%; min-height: clamp(300px, 31vw, 470px); }
-.about-me { position: absolute; left: 3%; bottom: 0; width: 41%; height: auto; pointer-events: none; }
+.about-me { position: absolute; left: 4%; bottom: 0; height: 94%; width: auto; max-width: 40%; object-fit: contain; object-position: bottom; pointer-events: none; }
 .about-text { display: flex; flex-direction: column; justify-content: center; min-height: clamp(240px, 24vw, 390px); }
 
 /* Work / Projects lists */
