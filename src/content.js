@@ -38,7 +38,7 @@ export const TEXT = {
     projects: [
       ['multi-threaded network file server', 'C++, TCP', 'A concurrent, crash-consistent file server for many simultaneous users and nested directories, using fine-grained reader-writer locks with hand-over-hand traversal and ordered disk writes that keep metadata consistent.'],
       ['virtual memory manager', 'C++', 'A demand-paged virtual memory system with swap- and file-backed pages, copy-on-write fork() and clock page replacement, designed to minimize disk I/O and page copies.'],
-      ['thread library', 'C++'],
+      ['thread library', 'C++', 'A preemptive, kernel-level thread library supporting multiple CPUs via timer interrupts, with context switching, mutexes, condition variables, and FIFO scheduling with CPU suspend/resume.'],
       ['sharded paxos key/value store', 'Go', 'A fault-tolerant sharded key/value store with Paxos-replicated groups, a shard master for configuration and load balancing, and atomic two-phase shard handoff that stays linearizable during reconfiguration.'],
       ['personal website', 'React, JavaScript, CSS', 'This site: React and Vite, binary art converted from my own drawings, draggable accessible windows, English/Spanish, and automatic deployment with GitHub Actions.'],
     ],
@@ -99,7 +99,7 @@ export const TEXT = {
     projects: [
       ['servidor de archivos en red multihilo', 'C++, TCP', 'Un servidor de archivos concurrente y resistente a fallos para muchos usuarios a la vez y directorios anidados, con bloqueos de lectura-escritura de grano fino, recorrido mano sobre mano y escrituras ordenadas en disco que mantienen los metadatos consistentes.'],
       ['gestor de memoria virtual', 'C++', 'Un sistema de memoria virtual con paginación bajo demanda, páginas respaldadas en swap y en archivos, fork() con copia en escritura y reemplazo de páginas por reloj, diseñado para minimizar la E/S de disco y las copias de páginas.'],
-      ['biblioteca de hilos', 'C++'],
+      ['biblioteca de hilos', 'C++', 'Una biblioteca de hilos apropiativa a nivel de kernel que funciona con varias CPU mediante interrupciones de temporizador, con cambio de contexto, mutex, variables de condición y planificación FIFO con suspensión y reanudación de CPU.'],
       ['almacén clave-valor fragmentado con Paxos', 'Go', 'Un almacén clave-valor fragmentado y tolerante a fallos, con grupos replicados con Paxos, un maestro de fragmentos para configuración y balanceo de carga, y transferencia atómica en dos fases que mantiene la linealizabilidad durante la reconfiguración.'],
       ['sitio web personal', 'React, JavaScript, CSS', 'Este sitio: React y Vite, arte binario hecho a partir de mis propios dibujos, ventanas arrastrables y accesibles, inglés/español y publicación automática con GitHub Actions.'],
     ],
