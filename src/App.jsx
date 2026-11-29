@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { TEXT } from './content.js'
 import { BOW, FLOWER } from './art.js'
 import Name from './components/Name.jsx'
@@ -6,9 +6,13 @@ import BinaryArt from './components/BinaryArt.jsx'
 import NavTabs from './components/NavTabs.jsx'
 import Window from './components/Window.jsx'
 import WindowContent from './components/WindowContent.jsx'
+import AskWindow from './components/AskWindow.jsx'
 import Footer from './components/Footer.jsx'
 import WingsCursor from './components/WingsCursor.jsx'
+import useAgent from './useAgent.js'
 import me from './assets/me.webp'
+
+const LIST_WINDOWS = ['work', 'projects', 'skills']
 
 // Remember the visitor's language between visits (if their browser allows it).
 function savedLang() {
@@ -22,9 +26,14 @@ function savedLang() {
 export default function App() {
   const [lang, setLang] = useState(savedLang)
   const [openWindow, setOpenWindow] = useState(null) // 'about' | 'work' | 'skills' | 'projects' | null
+  const [askOpen, setAskOpen] = useState(false)
   const stageRef = useRef(null)
   const openerRef = useRef(null) // the button that opened the window, so focus can go back to it
+  const askOpenerRef = useRef(null)
   const t = TEXT[lang]
+
+  // The assistant may open windows and switch language — these are the only page actions it gets.
+  const agent = useAgent({ lang, actions: { openWindow: setOpenWindow, setLang } })
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -36,28 +45,65 @@ export default function App() {
   }, [lang])
 
   function open(kind, button) {
+    if (kind === 'ask') {
+      askOpenerRef.current = button
+      setAskOpen((o) => !o)
+      return
+    }
     openerRef.current = button
     setOpenWindow(kind)
   }
 
-  function close() {
+  const close = useCallback(() => {
     setOpenWindow(null)
     openerRef.current?.focus()
-  }
+  }, [])
+
+  const closeAsk = useCallback(() => {
+    setAskOpen(false)
+    askOpenerRef.current?.focus()
+  }, [])
+
+  const isList = LIST_WINDOWS.includes(openWindow)
 
   return (
     <>
-      <main className="stage" ref={stageRef}>
+      <main className={askOpen ? 'stage has-ask' : 'stage'} ref={stageRef}>
         <Name />
         <BinaryArt id="bow" art={BOW} fitToWidth />
         <BinaryArt id="flower" art={FLOWER} fitToWidth />
         <img className="me" src={me} alt={t.meAlt} draggable="false" />
 
-        <NavTabs t={t} openWindow={openWindow} onOpen={open} />
+        <NavTabs t={t} openWindow={openWindow} askOpen={askOpen} onOpen={open} />
 
         {openWindow && (
-          <Window kind={openWindow} t={t} stageRef={stageRef} onClose={close}>
+          <Window
+            openKey={openWindow}
+            placement={askOpen ? 'left' : 'center'} // make room for the assistant on the right
+            className={isList ? 'win big' : 'win'}
+            bodyClass={['body', openWindow === 'about' ? 'about' : 'solo', isList && 'wide'].filter(Boolean).join(' ')}
+            closeLabel={t.close}
+            stageRef={stageRef}
+            onClose={close}
+          >
             <WindowContent kind={openWindow} t={t} />
+          </Window>
+        )}
+
+        {askOpen && (
+          <Window
+            id="ask-win"
+            labelledBy="ask-title"
+            className="win ask-win"
+            bodyClass="body ask-body"
+            placement="corner"
+            openKey="ask"
+            closeLabel={t.closeAsk}
+            escCloses={!openWindow} // Esc closes the content window first, then the assistant
+            stageRef={stageRef}
+            onClose={closeAsk}
+          >
+            <AskWindow t={t} chat={agent.chat} busy={agent.busy} onAsk={agent.ask} />
           </Window>
         )}
 
