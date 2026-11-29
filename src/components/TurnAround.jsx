@@ -1,17 +1,19 @@
 import { useEffect, useRef, useState } from 'react'
 import back from '../assets/back.webp'
+import turn from '../assets/turn.webp'
 import side from '../assets/side.webp'
 import front from '../assets/front.webp'
 
-// Stop-motion "turn around": hovering over Amanda flips back → side → front, one frame at a time.
+// Stop-motion "turn around": hovering over Amanda flips back → turning → side → front, one frame at a time.
 // Moving away flips back the other way. All frames are stacked and only one is shown,
-// so there's no loading flicker. Each frame's `left`/`width` line up the figures (see styles).
+// so there's no loading flicker. All four come from the same shot and share one crop, so they line up exactly.
 const FRAMES = [
   { src: back, className: 'frame-back' },
+  { src: turn, className: 'frame-turn' },
   { src: side, className: 'frame-side' },
   { src: front, className: 'frame-front' },
 ]
-const STEP_MS = 140 // time per frame — the stop-motion speed
+const STEP_MS = 120 // time per frame — the stop-motion speed
 
 export default function TurnAround({ alt }) {
   const [frame, setFrame] = useState(0)
