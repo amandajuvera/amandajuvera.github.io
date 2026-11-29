@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import back from '../assets/back.webp'
+import me from '../assets/me.webp' // smiling photo in the About window
 
 // Two-column list used by Work and Projects: name on the left, detail on the right.
 // Rows that have a description expand when clicked (or with Enter/Space) to show it.
@@ -57,7 +57,7 @@ export default function WindowContent({ kind, t }) {
   if (kind === 'about') {
     return (
       <>
-        <img className="about-me" src={back} alt={t.aboutAlt} />
+        <img className="about-me" src={me} alt={t.smilingAlt} />
         <div className="about-text">
           <h2 id="win-title">{t.aboutTitle}</h2>
           {t.about.map((p) => (
