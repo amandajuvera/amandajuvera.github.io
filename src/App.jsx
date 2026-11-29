@@ -10,7 +10,7 @@ import AskWindow from './components/AskWindow.jsx'
 import Footer from './components/Footer.jsx'
 import WingsCursor from './components/WingsCursor.jsx'
 import useAgent from './useAgent.js'
-import back from './assets/back.webp' // main page photo
+import TurnAround from './components/TurnAround.jsx'
 
 const LIST_WINDOWS = ['work', 'projects', 'skills']
 
@@ -72,7 +72,7 @@ export default function App() {
         <Name />
         <BinaryArt id="bow" art={BOW} fitToWidth animated />
         <BinaryArt id="flower" art={FLOWER} fitToWidth animated />
-        <img className="me" src={back} alt={t.backAlt} draggable="false" />
+        <TurnAround alt={t.backAlt} />
 
         <NavTabs t={t} openWindow={openWindow} askOpen={askOpen} onOpen={open} />
 

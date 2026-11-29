@@ -59,12 +59,17 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   left: 50%;
   bottom: 0;
   height: 55%;
-  width: auto;
-  transform: translateX(-45.4%); /* the figure sits left of the image's middle, so this centers her */
+  aspect-ratio: 395 / 760; /* the back photo's shape */
+  transform: translateX(-45.4%); /* centers the figure, which sits left of the photo's middle */
   z-index: 1;
   user-select: none;
-  -webkit-user-drag: none;
 }
+/* the three stop-motion frames, stacked; each lined up on her center */
+.me img { position: absolute; bottom: 0; height: 100%; visibility: hidden; -webkit-user-drag: none; pointer-events: none; }
+.me img.on { visibility: visible; }
+.me .frame-back { left: 0; width: 100%; }
+.me .frame-side { left: -3.19%; width: 91.39%; }
+.me .frame-front { left: -7.19%; width: 94.68%; }
 
 /* ---------- Black bracket buttons ---------- */
 .tab {
@@ -257,6 +262,7 @@ button.row:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   .win, .win.ask-win { order: 2; width: 100%; }
   #t-ask { grid-column: 1 / -1; }
   .me { order: 3; transform: none; height: auto; width: 72%; align-self: center; }
+  .me img { height: 100%; }
   .art { order: 4; width: 100% !important; align-self: center; }
   .foot { order: 5; }
   .body { padding: 12px 16px 24px; }
