@@ -70,8 +70,8 @@ export default function App() {
     <>
       <main className={askOpen ? 'stage has-ask' : 'stage'} ref={stageRef}>
         <Name />
-        <BinaryArt id="bow" art={BOW} fitToWidth />
-        <BinaryArt id="flower" art={FLOWER} fitToWidth />
+        <BinaryArt id="bow" art={BOW} fitToWidth animated />
+        <BinaryArt id="flower" art={FLOWER} fitToWidth animated />
         <img className="me" src={back} alt={t.backAlt} draggable="false" />
 
         <NavTabs t={t} openWindow={openWindow} askOpen={askOpen} onOpen={open} />

@@ -35,6 +35,8 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   white-space: nowrap;
   z-index: 2;
   pointer-events: none;
+  -webkit-text-stroke: .6px var(--ink);
+  text-shadow: 0 0 4px rgba(0, 0, 0, .55), 0 0 10px rgba(0, 0, 0, .25);
 }
 
 /* Binary drawings */
@@ -68,22 +70,30 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
 .tab {
   position: absolute;
   z-index: 3;
-  background: var(--ink);
-  color: #fff;
+  background: rgba(255, 255, 255, .18);
+  color: var(--ink);
   border: 0;
-  font: 400 clamp(16px, 1.9vw, 27px)/1 "Bodoni Moda", Georgia, serif;
+  font: 600 clamp(15px, 1.55vw, 23px)/1 "Bodoni Moda", Georgia, serif;
   text-transform: uppercase;
-  padding: .16em .32em .12em;
-  transition: transform .15s;
+  letter-spacing: -.01em;
+  padding: .3em .45em .25em;
+  min-height: 44px;
+  /* the soft look: a thin stroke on the letters, a dark blurred halo, and a blur of the art behind */
+  -webkit-text-stroke: .5px var(--ink);
+  text-shadow: 0 0 3px rgba(0, 0, 0, .55), 0 0 7px rgba(0, 0, 0, .3);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  transition: text-shadow .2s, transform .2s;
 }
-.tab:hover { transform: translate(-2px, -2px); box-shadow: 3px 3px 0 #9a9a9a; }
+.tab:hover { transform: translateY(-1px); text-shadow: 0 0 2px rgba(0, 0, 0, .6), 0 0 12px rgba(0, 0, 0, .45); }
+.tab[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .tab:focus-visible, .icons a:focus-visible, .win button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
-#t-about { left: 14.2%; top: 47.2%; }
-#t-work { left: 33.6%; top: 79.8%; }
-#t-skills { left: 77%; top: 50%; }
-#t-projects { left: 72.6%; top: 76.6%; }
-#t-ask { left: 4.5%; top: 63.5%; }
+#t-about { left: 22.5%; top: 61.5%; }
+#t-projects { left: 30%; top: 80.5%; }
+#t-work { left: 75.5%; top: 56.5%; }
+#t-skills { left: 70.5%; top: 77.5%; }
+#t-ask { left: 4.5%; top: 70%; }
 
 /* ---------- Footer ---------- */
 .foot {
@@ -99,6 +109,10 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
 .foot .tab { position: static; }
 .tab.lang {
   background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  font-weight: 400;
+  text-shadow: 0 0 3px rgba(0, 0, 0, .35);
   color: var(--ink);
   padding: 4px 0;
   min-height: 44px;

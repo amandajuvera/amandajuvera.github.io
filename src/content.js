@@ -13,7 +13,7 @@ export const TEXT = {
     langLabel: 'Ver el sitio en español',
     close: 'Close window',
     nav: 'Main',
-    tabs: { about: '[About]', work: '[Work]', skills: '[Skills]', projects: '[Projects]', ask: '[Ask me]' },
+    tabs: { about: 'About me', work: 'Work', skills: 'Skills', projects: 'Projects', ask: 'Ask me' },
     smilingAlt: 'Amanda Juvera smiling, sitting in a black off-the-shoulder top',
 
     aboutTitle: '[about me]',
@@ -74,7 +74,7 @@ export const TEXT = {
     langLabel: 'View the site in English',
     close: 'Cerrar ventana',
     nav: 'Principal',
-    tabs: { about: '[Sobre mí]', work: '[Experiencia]', skills: '[Habilidades]', projects: '[Proyectos]', ask: '[Pregúntame]' },
+    tabs: { about: 'Sobre mí', work: 'Experiencia', skills: 'Habilidades', projects: 'Proyectos', ask: 'Pregúntame' },
     smilingAlt: 'Amanda Juvera sonriendo, sentada, con una blusa negra de hombros descubiertos',
 
     aboutTitle: '[sobre mí]',
