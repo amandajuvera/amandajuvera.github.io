@@ -79,6 +79,8 @@ export default function BinaryArt({ id, art, fitToWidth = false, animated = fals
     }
 
     function tick() {
+      // Paused while a pop-up window is open: the art is blurred then, and redrawing it would waste effort.
+      if (el.closest('.has-window')) return
       const now = performance.now()
 
       // decode intro

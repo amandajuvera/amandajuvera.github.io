@@ -14,7 +14,7 @@ function List({ title, rows, hint }) {
 
   return (
     <div className="work">
-      <h2 id="win-title">{title}</h2>
+      <h2 id="win-title" className="sr-only">{title}</h2>
       {hint && <p className="list-hint">{hint}</p>}
       <ul className="jobs">
         {rows.map(([left, right, description], i) => {
@@ -59,7 +59,7 @@ export default function WindowContent({ kind, t }) {
       <>
         <img className="about-me" src={me} alt={t.smilingAlt} />
         <div className="about-text">
-          <h2 id="win-title">{t.aboutTitle}</h2>
+          <h2 id="win-title" className="sr-only">{t.aboutTitle}</h2>
           {t.about.map((p) => (
             <p key={p}>{p}</p>
           ))}
@@ -72,7 +72,7 @@ export default function WindowContent({ kind, t }) {
   if (kind === 'skills') {
     return (
       <div className="work">
-        <h2 id="win-title">{t.skillsTitle}</h2>
+        <h2 id="win-title" className="sr-only">{t.skillsTitle}</h2>
         <div className="skills">
           {t.skills.map(([group, items]) => (
             <section key={group}>
