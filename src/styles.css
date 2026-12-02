@@ -121,13 +121,6 @@ body { font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
   color: #333;
   letter-spacing: .01em;
 }
-.icons .resume {
-  width: auto;
-  padding: 0 10px;
-  font: 400 clamp(15px, 1.3vw, 18px)/1 Inter, system-ui, sans-serif;
-  text-decoration: none;
-}
-.icons .resume:hover { text-decoration: underline; text-underline-offset: 4px; }
 .tab.lang {
   background: none;
   font: 400 clamp(15px, 1.3vw, 18px)/1 Inter, system-ui, sans-serif;
